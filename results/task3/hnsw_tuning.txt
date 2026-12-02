@@ -1,0 +1,22 @@
+
+HNSW PARAMETER TUNING RESULTS
+
+Dataset: 50,000 vectors
+Dimensions: 128
+Queries: 100
+Top K: 10
+Exact search time: 0.1826 seconds
+
+efSearch    Time (seconds)    Recall@10
+32          0.0090            0.4350
+64          0.0180            0.6120
+128         0.0347            0.7930
+256         0.0642            0.9070
+
+Conclusion:
+Increasing efSearch improved recall but also
+increased search time.
+
+Selected configuration:
+efSearch = 256
+Recall@10 = 90.70%

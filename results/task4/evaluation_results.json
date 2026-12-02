@@ -1,0 +1,378 @@
+{
+    "configuration_a": {
+        "top_k": 5,
+        "min_score": null,
+        "total_queries": 15,
+        "hit_at_1": 1.0,
+        "hit_at_3": 1.0,
+        "hit_at_5": 1.0,
+        "mrr": 1.0
+    },
+    "configuration_b": {
+        "top_k": 5,
+        "min_score": 0.6,
+        "total_queries": 15,
+        "hit_at_1": 0.5333,
+        "hit_at_3": 0.5333,
+        "hit_at_5": 0.5333,
+        "mrr": 0.5333
+    },
+    "details_a": [
+        {
+            "id": 1,
+            "query": "How do computers learn patterns from training data?",
+            "expected_source": "machine_learning.pdf",
+            "expected_pages": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+            ],
+            "first_correct_rank": 1
+        },
+        {
+            "id": 2,
+            "query": "What is the difference between classification and regression?",
+            "expected_source": "machine_learning.pdf",
+            "expected_pages": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+            ],
+            "first_correct_rank": 1
+        },
+        {
+            "id": 3,
+            "query": "How does clustering discover hidden patterns in unlabeled data?",
+            "expected_source": "machine_learning.pdf",
+            "expected_pages": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+            ],
+            "first_correct_rank": 1
+        },
+        {
+            "id": 4,
+            "query": "What computing resources can organizations rent through cloud services?",
+            "expected_source": "cloud_computing.pdf",
+            "expected_pages": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+            ],
+            "first_correct_rank": 1
+        },
+        {
+            "id": 5,
+            "query": "What does Infrastructure as a Service provide?",
+            "expected_source": "cloud_computing.pdf",
+            "expected_pages": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+            ],
+            "first_correct_rank": 1
+        },
+        {
+            "id": 6,
+            "query": "How does encryption protect cloud information?",
+            "expected_source": "cloud_computing.pdf",
+            "expected_pages": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+            ],
+            "first_correct_rank": 1
+        },
+        {
+            "id": 7,
+            "query": "What are common applications of artificial intelligence?",
+            "expected_source": "artificial_intelligence.docx",
+            "expected_pages": [
+                null
+            ],
+            "first_correct_rank": 1
+        },
+        {
+            "id": 8,
+            "query": "How does natural language processing help computers?",
+            "expected_source": "artificial_intelligence.docx",
+            "expected_pages": [
+                null
+            ],
+            "first_correct_rank": 1
+        },
+        {
+            "id": 9,
+            "query": "What are neural networks with multiple layers used for?",
+            "expected_source": "artificial_intelligence.docx",
+            "expected_pages": [
+                null
+            ],
+            "first_correct_rank": 1
+        },
+        {
+            "id": 10,
+            "query": "How do relational databases organize information?",
+            "expected_source": "database_systems.txt",
+            "expected_pages": [
+                null
+            ],
+            "first_correct_rank": 1
+        },
+        {
+            "id": 11,
+            "query": "What is the purpose of primary keys in SQL databases?",
+            "expected_source": "database_systems.txt",
+            "expected_pages": [
+                null
+            ],
+            "first_correct_rank": 1
+        },
+        {
+            "id": 12,
+            "query": "How do vector databases perform similarity search?",
+            "expected_source": "database_systems.txt",
+            "expected_pages": [
+                null
+            ],
+            "first_correct_rank": 1
+        },
+        {
+            "id": 13,
+            "query": "What are lists and dictionaries used for in Python?",
+            "expected_source": "python_programming.txt",
+            "expected_pages": [
+                null
+            ],
+            "first_correct_rank": 1
+        },
+        {
+            "id": 14,
+            "query": "Why are tuples considered immutable?",
+            "expected_source": "python_programming.txt",
+            "expected_pages": [
+                null
+            ],
+            "first_correct_rank": 1
+        },
+        {
+            "id": 15,
+            "query": "How can Python read and write text files?",
+            "expected_source": "python_programming.txt",
+            "expected_pages": [
+                null
+            ],
+            "first_correct_rank": 1
+        }
+    ],
+    "details_b": [
+        {
+            "id": 1,
+            "query": "How do computers learn patterns from training data?",
+            "expected_source": "machine_learning.pdf",
+            "expected_pages": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+            ],
+            "first_correct_rank": 1
+        },
+        {
+            "id": 2,
+            "query": "What is the difference between classification and regression?",
+            "expected_source": "machine_learning.pdf",
+            "expected_pages": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+            ],
+            "first_correct_rank": null
+        },
+        {
+            "id": 3,
+            "query": "How does clustering discover hidden patterns in unlabeled data?",
+            "expected_source": "machine_learning.pdf",
+            "expected_pages": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+            ],
+            "first_correct_rank": null
+        },
+        {
+            "id": 4,
+            "query": "What computing resources can organizations rent through cloud services?",
+            "expected_source": "cloud_computing.pdf",
+            "expected_pages": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+            ],
+            "first_correct_rank": 1
+        },
+        {
+            "id": 5,
+            "query": "What does Infrastructure as a Service provide?",
+            "expected_source": "cloud_computing.pdf",
+            "expected_pages": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+            ],
+            "first_correct_rank": 1
+        },
+        {
+            "id": 6,
+            "query": "How does encryption protect cloud information?",
+            "expected_source": "cloud_computing.pdf",
+            "expected_pages": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+            ],
+            "first_correct_rank": null
+        },
+        {
+            "id": 7,
+            "query": "What are common applications of artificial intelligence?",
+            "expected_source": "artificial_intelligence.docx",
+            "expected_pages": [
+                null
+            ],
+            "first_correct_rank": 1
+        },
+        {
+            "id": 8,
+            "query": "How does natural language processing help computers?",
+            "expected_source": "artificial_intelligence.docx",
+            "expected_pages": [
+                null
+            ],
+            "first_correct_rank": null
+        },
+        {
+            "id": 9,
+            "query": "What are neural networks with multiple layers used for?",
+            "expected_source": "artificial_intelligence.docx",
+            "expected_pages": [
+                null
+            ],
+            "first_correct_rank": null
+        },
+        {
+            "id": 10,
+            "query": "How do relational databases organize information?",
+            "expected_source": "database_systems.txt",
+            "expected_pages": [
+                null
+            ],
+            "first_correct_rank": 1
+        },
+        {
+            "id": 11,
+            "query": "What is the purpose of primary keys in SQL databases?",
+            "expected_source": "database_systems.txt",
+            "expected_pages": [
+                null
+            ],
+            "first_correct_rank": null
+        },
+        {
+            "id": 12,
+            "query": "How do vector databases perform similarity search?",
+            "expected_source": "database_systems.txt",
+            "expected_pages": [
+                null
+            ],
+            "first_correct_rank": 1
+        },
+        {
+            "id": 13,
+            "query": "What are lists and dictionaries used for in Python?",
+            "expected_source": "python_programming.txt",
+            "expected_pages": [
+                null
+            ],
+            "first_correct_rank": 1
+        },
+        {
+            "id": 14,
+            "query": "Why are tuples considered immutable?",
+            "expected_source": "python_programming.txt",
+            "expected_pages": [
+                null
+            ],
+            "first_correct_rank": null
+        },
+        {
+            "id": 15,
+            "query": "How can Python read and write text files?",
+            "expected_source": "python_programming.txt",
+            "expected_pages": [
+                null
+            ],
+            "first_correct_rank": 1
+        }
+    ]
+}

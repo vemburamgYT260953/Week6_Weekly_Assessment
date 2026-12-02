@@ -1,0 +1,274 @@
+Database Systems Guide
+======================
+
+Introduction
+------------
+A database stores and organizes structured information.
+Database management systems support data retrieval and modification.
+
+Relational Databases
+--------------------
+Relational databases organize information into tables.
+SQL is used to query and manage relational data.
+Primary keys uniquely identify records.
+
+Vector Databases
+----------------
+Vector databases store numerical embeddings.
+Similarity search retrieves items with related meanings.
+Metadata filtering narrows search results using stored attributes.
+
+Introduction
+------------
+A database stores and organizes structured information.
+Database management systems support data retrieval and modification.
+
+Relational Databases
+--------------------
+Relational databases organize information into tables.
+SQL is used to query and manage relational data.
+Primary keys uniquely identify records.
+
+Vector Databases
+----------------
+Vector databases store numerical embeddings.
+Similarity search retrieves items with related meanings.
+Metadata filtering narrows search results using stored attributes.
+
+Introduction
+------------
+A database stores and organizes structured information.
+Database management systems support data retrieval and modification.
+
+Relational Databases
+--------------------
+Relational databases organize information into tables.
+SQL is used to query and manage relational data.
+Primary keys uniquely identify records.
+
+Vector Databases
+----------------
+Vector databases store numerical embeddings.
+Similarity search retrieves items with related meanings.
+Metadata filtering narrows search results using stored attributes.
+
+Introduction
+------------
+A database stores and organizes structured information.
+Database management systems support data retrieval and modification.
+
+Relational Databases
+--------------------
+Relational databases organize information into tables.
+SQL is used to query and manage relational data.
+Primary keys uniquely identify records.
+
+Vector Databases
+----------------
+Vector databases store numerical embeddings.
+Similarity search retrieves items with related meanings.
+Metadata filtering narrows search results using stored attributes.
+
+Introduction
+------------
+A database stores and organizes structured information.
+Database management systems support data retrieval and modification.
+
+Relational Databases
+--------------------
+Relational databases organize information into tables.
+SQL is used to query and manage relational data.
+Primary keys uniquely identify records.
+
+Vector Databases
+----------------
+Vector databases store numerical embeddings.
+Similarity search retrieves items with related meanings.
+Metadata filtering narrows search results using stored attributes.
+
+Introduction
+------------
+A database stores and organizes structured information.
+Database management systems support data retrieval and modification.
+
+Relational Databases
+--------------------
+Relational databases organize information into tables.
+SQL is used to query and manage relational data.
+Primary keys uniquely identify records.
+
+Vector Databases
+----------------
+Vector databases store numerical embeddings.
+Similarity search retrieves items with related meanings.
+Metadata filtering narrows search results using stored attributes.
+
+Introduction
+------------
+A database stores and organizes structured information.
+Database management systems support data retrieval and modification.
+
+Relational Databases
+--------------------
+Relational databases organize information into tables.
+SQL is used to query and manage relational data.
+Primary keys uniquely identify records.
+
+Vector Databases
+----------------
+Vector databases store numerical embeddings.
+Similarity search retrieves items with related meanings.
+Metadata filtering narrows search results using stored attributes.
+
+Introduction
+------------
+A database stores and organizes structured information.
+Database management systems support data retrieval and modification.
+
+Relational Databases
+--------------------
+Relational databases organize information into tables.
+SQL is used to query and manage relational data.
+Primary keys uniquely identify records.
+
+Vector Databases
+----------------
+Vector databases store numerical embeddings.
+Similarity search retrieves items with related meanings.
+Metadata filtering narrows search results using stored attributes.
+
+Introduction
+------------
+A database stores and organizes structured information.
+Database management systems support data retrieval and modification.
+
+Relational Databases
+--------------------
+Relational databases organize information into tables.
+SQL is used to query and manage relational data.
+Primary keys uniquely identify records.
+
+Vector Databases
+----------------
+Vector databases store numerical embeddings.
+Similarity search retrieves items with related meanings.
+Metadata filtering narrows search results using stored attributes.
+
+Introduction
+------------
+A database stores and organizes structured information.
+Database management systems support data retrieval and modification.
+
+Relational Databases
+--------------------
+Relational databases organize information into tables.
+SQL is used to query and manage relational data.
+Primary keys uniquely identify records.
+
+Vector Databases
+----------------
+Vector databases store numerical embeddings.
+Similarity search retrieves items with related meanings.
+Metadata filtering narrows search results using stored attributes.
+
+Introduction
+------------
+A database stores and organizes structured information.
+Database management systems support data retrieval and modification.
+
+Relational Databases
+--------------------
+Relational databases organize information into tables.
+SQL is used to query and manage relational data.
+Primary keys uniquely identify records.
+
+Vector Databases
+----------------
+Vector databases store numerical embeddings.
+Similarity search retrieves items with related meanings.
+Metadata filtering narrows search results using stored attributes.
+
+Introduction
+------------
+A database stores and organizes structured information.
+Database management systems support data retrieval and modification.
+
+Relational Databases
+--------------------
+Relational databases organize information into tables.
+SQL is used to query and manage relational data.
+Primary keys uniquely identify records.
+
+Vector Databases
+----------------
+Vector databases store numerical embeddings.
+Similarity search retrieves items with related meanings.
+Metadata filtering narrows search results using stored attributes.
+
+Introduction
+------------
+A database stores and organizes structured information.
+Database management systems support data retrieval and modification.
+
+Relational Databases
+--------------------
+Relational databases organize information into tables.
+SQL is used to query and manage relational data.
+Primary keys uniquely identify records.
+
+Vector Databases
+----------------
+Vector databases store numerical embeddings.
+Similarity search retrieves items with related meanings.
+Metadata filtering narrows search results using stored attributes.
+
+Introduction
+------------
+A database stores and organizes structured information.
+Database management systems support data retrieval and modification.
+
+Relational Databases
+--------------------
+Relational databases organize information into tables.
+SQL is used to query and manage relational data.
+Primary keys uniquely identify records.
+
+Vector Databases
+----------------
+Vector databases store numerical embeddings.
+Similarity search retrieves items with related meanings.
+Metadata filtering narrows search results using stored attributes.
+
+Introduction
+------------
+A database stores and organizes structured information.
+Database management systems support data retrieval and modification.
+
+Relational Databases
+--------------------
+Relational databases organize information into tables.
+SQL is used to query and manage relational data.
+Primary keys uniquely identify records.
+
+Vector Databases
+----------------
+Vector databases store numerical embeddings.
+Similarity search retrieves items with related meanings.
+Metadata filtering narrows search results using stored attributes.
+
+Introduction
+------------
+A database stores and organizes structured information.
+Database management systems support data retrieval and modification.
+
+Relational Databases
+--------------------
+Relational databases organize information into tables.
+SQL is used to query and manage relational data.
+Primary keys uniquely identify records.
+
+Vector Databases
+----------------
+Vector databases store numerical embeddings.
+Similarity search retrieves items with related meanings.
+Metadata filtering narrows search results using stored attributes.

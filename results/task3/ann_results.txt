@@ -1,0 +1,23 @@
+
+ANN vs Exact Search Experiment
+
+Dataset: 50,000 vectors
+Dimensions: 128
+Queries: 100
+Top K: 10
+
+Exact Search: FAISS IndexFlatL2
+Execution Time: 0.2107 seconds
+
+Approximate Search: FAISS IndexHNSWFlat
+Execution Time: 0.0257 seconds
+
+Recall@10: 0.6120 (61.20%)
+
+Speed Improvement: 8.20x
+
+Conclusion:
+HNSW achieved approximately 8.2x faster search
+than exact search in this experiment, with 61.2%
+Recall@10. This demonstrates the speed-accuracy
+trade-off of approximate nearest-neighbor search.

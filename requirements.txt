@@ -1,0 +1,32 @@
+
+# Embeddings and Machine Learning
+sentence-transformers==6.3.0
+transformers==5.25.0
+torch==2.15.0
+numpy==2.5.5
+scikit-learn==1.9.1
+pandas==3.1.2
+matplotlib==3.11.2
+
+# Vector Databases and Similarity Search
+faiss-cpu==1.16.0
+qdrant-client==1.20.0
+
+# Document Processing and Chunking
+PyMuPDF==2.2
+python-docx==1.2.0
+langchain-text-splitters==1.2.0
+tiktoken==0.14.0
+tqdm==4.70.1
+
+# API Development
+fastapi==0.165.0
+uvicorn==0.55.0
+pydantic==2.14.4
+python-multipart==0.0.34
+
+# Testing
+pytest==9.2.0
+httpx==0.29.0
+
+tqdm==4.70.1
